@@ -1,0 +1,23 @@
+{
+  "project_info": {
+    "project_number": "460265489056",
+    "project_id": "gestion-bancaire-35df5",
+    "storage_bucket": "gestion-bancaire-35df5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460265489056:android:3a80124b6a70d4c84bffc5",
+        "android_client_info": {
+          "package_name": "com.example.gestion_bancaire"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyChdASN1HkTl-rgE6R2jPahxb26DczaJ3M"
+        }
+      ]
+    }
+  ],
+  "configuration_version": "1"
+}
